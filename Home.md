@@ -1,6 +1,6 @@
 <div>
     <h1>豪客互联广告接入文档</h1>
-    <h3>Android SDK—（banner|插屏）接入说明文档 V0.1</h3>
+    <h5>Android SDK（banner|插屏）--V0.1</h5>
 </div>
 <div id="mainContent" class="mainContent">
     <h2 id="1">1.  SDK嵌入</h2>
